@@ -45,6 +45,7 @@ The [comparison](COMPARISON.md) records object-storage backends, licenses, the r
 
 - [Chroma](https://github.com/chroma-core/chroma) - Search database whose distributed deployment uses object-backed indexes and the wal3 log.
 - [HelixDB](https://github.com/HelixDB/helix-db) - Graph database with vector and full-text search over SlateDB storage on S3-compatible buckets.
+- [Infino](https://github.com/infino-ai/infino) - Embedded library for BM25, vector, hybrid and SQL search, with the index stored inside Parquet files on S3, Google Cloud Storage, Azure Blob Storage, or local disk.
 - [LanceDB](https://github.com/lancedb/lancedb) - Embedded vector and multimodal database over Lance datasets in S3, Google Cloud Storage, or Azure Blob Storage.
 - [Milvus](https://github.com/milvus-io/milvus) - Vector database with collection data and indexes in object storage and a separately configured write-ahead log.
 - [OpenData Vector](https://github.com/opendata-oss/opendata/tree/main/vector) - Early vector database with metadata filtering on SlateDB storage.
